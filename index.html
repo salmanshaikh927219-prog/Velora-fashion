@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VELORA | Luxury Fashion Store</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,Arial,sans-serif}
+    body{background:#fafafa;color:#111;line-height:1.6}
+    img{max-width:100%;display:block}/* HEADER */
+header{background:#fff;position:sticky;top:0;z-index:999;border-bottom:1px solid #eaeaea}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 50px}
+.logo{font-size:28px;font-weight:700;letter-spacing:3px}
+.icons span{margin-left:20px;font-size:14px;cursor:pointer}
+nav{display:flex;justify-content:center;gap:40px;padding:12px 0;border-top:1px solid #eee}
+nav a{text-decoration:none;color:#111;font-size:14px;font-weight:600}
+
+/* HERO */
+.hero{height:85vh;background:url('https://images.unsplash.com/photo-1489987707025-afc232f7ea0f') center/cover no-repeat;position:relative;display:flex;align-items:center;justify-content:center}
+.hero::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.hero-content{position:relative;color:#fff;text-align:center}
+.hero h1{font-size:60px;margin-bottom:15px;letter-spacing:2px}
+.hero p{font-size:20px;margin-bottom:25px}
+.hero button{padding:15px 40px;background:#000;color:#fff;border:none;font-size:14px;letter-spacing:1px;cursor:pointer}
+
+/* SECTIONS */
+.section{padding:80px 60px}
+.section h2{text-align:center;font-size:34px;margin-bottom:50px;letter-spacing:1px}
+
+/* CATEGORIES */
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+.cat{position:relative;height:360px;border-radius:12px;overflow:hidden}
+.cat img{width:100%;height:100%;object-fit:cover}
+.cat span{position:absolute;bottom:20px;left:20px;background:#000;color:#fff;padding:10px 18px;font-size:15px}
+
+/* PRODUCTS */
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:35px}
+.product{background:#fff;border:1px solid #eee;padding:15px}
+.product img{height:340px;object-fit:cover}
+.product h3{font-size:16px;margin:12px 0 5px}
+.product p{font-size:13px;color:#777}
+.price{font-weight:700;margin:10px 0}
+.product button{width:100%;padding:12px;background:#000;color:#fff;border:none;cursor:pointer}
+
+/* BANNER */
+.banner{background:url('https://images.unsplash.com/photo-1520975916090-3105956dac38') center/cover no-repeat;height:60vh;position:relative;display:flex;align-items:center}
+.banner::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.banner div{position:relative;color:#fff;padding-left:60px}
+.banner h2{font-size:48px;margin-bottom:10px}
+
+/* FEATURES */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;text-align:center}
+.feature{background:#fff;padding:35px;border-radius:12px;border:1px solid #eee}
+.feature h3{margin-bottom:10px}
+
+/* FOOTER */
+footer{background:#111;color:#ccc;padding:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px}
+footer h4{color:#fff;margin-bottom:18px}
+footer a,footer p{font-size:13px;color:#ccc;text-decoration:none;display:block;margin-bottom:10px}
+.copy{text-align:center;margin-top:40px;font-size:12px;color:#777}
+
+@media(max-width:768px){
+  .hero h1{font-size:38px}
+  .section{padding:60px 25px}
+  .banner div{padding-left:25px}
+}
+
+  </style>
+</head>
+<body><header>
+  <div class="topbar">
+    <div class="logo">VELORA</div>
+    <div class="icons"><span>Search</span><span>Account</span><span>Cart (0)</span></div>
+  </div>
+  <nav>
+    <a href="#">MEN</a><a href="#">WOMEN</a><a href="#">BRANDS</a><a href="#">SHOES</a><a href="#">ACCESSORIES</a><a href="#">SALE</a>
+  </nav>
+</header><section class="hero">
+  <div class="hero-content">
+    <h1>Luxury Fashion Elevated</h1>
+    <p>Global Brands • Timeless Style</p>
+    <button>SHOP COLLECTION</button>
+  </div>
+</section><section class="section">
+  <h2>Shop By Category</h2>
+  <div class="categories">
+    <div class="cat"><img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47"><span>Men</span></div>
+    <div class="cat"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f"><span>Women</span></div>
+    <div class="cat"><img src="https://images.unsplash.com/photo-1520975916090-3105956dac38"><span>Footwear</span></div>
+    <div class="cat"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c"><span>Accessories</span></div>
+  </div>
+</section><section class="section">
+  <h2>Trending Products</h2>
+  <div class="products">
+    <div class="product"><img src="https://images.unsplash.com/photo-1542060748-10c28b62716f"><h3>Premium Denim Jacket</h3><p>Velora</p><div class="price">₹6,999</div><button>Add to Cart</button></div>
+    <div class="product"><img src="https://images.unsplash.com/photo-1618354691373-66b1caa59f4c"><h3>Designer Hoodie</h3><p>Velora</p><div class="price">₹4,499</div><button>Add to Cart</button></div>
+    <div class="product"><img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf"><h3>Classic Slim Jeans</h3><p>Velora</p><div class="price">₹3,999</div><button>Add to Cart</button></div>
+    <div class="product"><img src="https://images.unsplash.com/photo-1520975916090-3105956dac38"><h3>Luxury T‑Shirt</h3><p>Velora</p><div class="price">₹2,499</div><button>Add to Cart</button></div>
+    <div class="product"><img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f"><h3>Leather Sneakers</h3><p>Velora</p><div class="price">₹7,999</div><button>Add to Cart</button></div>
+    <div class="product"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"><h3>Luxury Watch</h3><p>Velora</p><div class="price">₹12,999</div><button>Add to Cart</button></div>
+  </div>
+</section><section class="banner">
+  <div>
+    <h2>Exclusive Designer Sale</h2>
+    <p>Up to 40% off on premium collections</p>
+  </div>
+</section><section class="section">
+  <h2>Why Choose Velora</h2>
+  <div class="features">
+    <div class="feature"><h3>100% Authentic</h3><p>Original global brands</p></div>
+    <div class="feature"><h3>Fast Delivery</h3><p>Pan India shipping</p></div>
+    <div class="feature"><h3>Easy Returns</h3><p>Hassle free policy</p></div>
+    <div class="feature"><h3>Secure Payments</h3><p>Trusted gateways</p></div>
+  </div>
+</section><footer>
+  <div class="footer-grid">
+    <div><h4>VELORA</h4><p>Luxury fashion destination inspired by global premium brands.</p></div>
+    <div><h4>Customer Care</h4><a href="#">Contact</a><a href="#">Shipping</a><a href="#">Returns</a></div>
+    <div><h4>About</h4><a href="#">Our Story</a><a href="#">Careers</a><a href="#">Stores</a></div>
+    <div><h4>Legal</h4><a href="#">Privacy Policy</a><a href="#">Terms</a></div>
+  </div>
+  <div class="copy">© 2026 Velora. All rights reserved.</div>
+</footer></body>
+</html>
